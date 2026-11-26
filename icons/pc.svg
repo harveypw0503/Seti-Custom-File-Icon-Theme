@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800px" height="800px" viewBox="0 0 32 32">
+
+<g transform="translate(4.0000,4.0000) scale(0.75)" data-icon-pad="1"><g fill="none" fill-rule="evenodd">
+
+<path d="m0 0h32v32h-32z" />
+
+<path d="m32 3v22h-12v3h4v2h-16v-2h4v-3h-12v-22zm-14 25v-3h-4v3z" fill="#0000ff " />
+
+</g>
+
+</g></svg>

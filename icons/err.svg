@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" id="Capa_1" x="0px" y="0px" viewBox="0 0 50 50" style="enable-background:new 0 0 50 50;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#ff000d;}
+</style>
+<g transform="translate(6.2500,6.2500) scale(0.75)" data-icon-pad="1"><path class="st0" d="M25,0C11.2,0,0,11.2,0,25s11.2,25,25,25s25-11.2,25-25S38.8,0,25,0z M34.7,33.3c0.4,0.4,0.4,1,0,1.4  C34.5,34.9,34.3,35,34,35s-0.5-0.1-0.7-0.3L25,26.4l-8.3,8.3C16.5,34.9,16.3,35,16,35s-0.5-0.1-0.7-0.3c-0.4-0.4-0.4-1,0-1.4  l8.3-8.3l-8.3-8.3c-0.4-0.4-0.4-1,0-1.4s1-0.4,1.4,0l8.3,8.3l8.3-8.3c0.4-0.4,1-0.4,1.4,0s0.4,1,0,1.4L26.4,25L34.7,33.3z" />
+</g></svg>

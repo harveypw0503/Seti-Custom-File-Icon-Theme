@@ -1573,8 +1573,24 @@
     "_af": {
       "iconPath": "./af.svg"
     },
+    "_apple": {
+      "fontCharacter": "\\E002",
+      "fontColor": "#D8D8D8"
+    },
+    "_arsc": {
+      "iconPath": "./arsc.svg"
+    },
+    "_art": {
+      "iconPath": "./art.svg"
+    },
     "_aseprite": {
       "iconPath": "./aseprite.svg"
+    },
+    "_aup": {
+      "iconPath": "./aup.svg"
+    },
+    "_auto": {
+      "iconPath": "./auto.svg"
     },
     "_bak": {
       "iconPath": "./bak.svg"
@@ -1591,6 +1607,12 @@
     "_blob":{
       "iconPath": "./blob.svg"
     },
+    "_book": {
+      "iconPath": "./book.svg"
+    },
+    "_boot": {
+      "iconPath": "./boot.svg"
+    },
     "_btw": {
       "iconPath": "./btw.svg"
     },
@@ -1599,6 +1621,9 @@
     },
     "_card": {
       "iconPath": "./card.svg"
+    },
+    "_cdm": {
+      "iconPath": "./cdm.svg"
     },
     "_chproj": {
       "iconPath": "./chproj.svg"
@@ -1615,17 +1640,27 @@
     "_dat": {
       "iconPath": "./dat.svg"
     },
+    "_database": {
+      "fontCharacter": "\\E022",
+      "fontColor": "#0D6EFD"
+    },
     "_dn": {
       "iconPath": "./dn.svg"
     },
     "_drawio": {
       "iconPath": "./drawio.svg"
     },
-    "_dwt": {
-      "iconPath": "./dwt.svg"
+    "_dwf": {
+      "iconPath": "./dwf.svg"
     },
     "_dwg": {
       "iconPath": "./dwg.svg"
+    },
+    "_dwt": {
+      "iconPath": "./dwt.svg"
+    },
+    "_dxf": {
+      "iconPath": "./dxf.svg"
     },
     "_elf": {
       "iconPath": "./elf.svg"
@@ -1639,8 +1674,20 @@
     "_epub": {
       "iconPath": "./epub.svg"
     },
+    "_err": {
+      "iconPath": "./err.svg"
+    },
     "_exe": {
       "iconPath": "./exe.svg"
+    },
+    "_f": {
+      "iconPath": "./f.svg"
+    },
+    "_fds": {
+      "iconPath": "./fds.svg"
+    },
+    "_fus": {
+      "iconPath": "./fus.svg"
     },
     "_gcode": {
       "iconPath": "./gcode.svg"
@@ -1648,11 +1695,32 @@
     "_ggr": {
       "iconPath": "./ggr.svg"
     },
+    "_glsl": {
+      "iconPath": "./glsl.svg"
+    },
+    "_gid": {
+      "iconPath": "./gid.svg"
+    },
+    "_gs": {
+      "iconPath": "./gs.svg"
+    },
     "_gvdesign": {
       "iconPath": "./gvdesign.svg"
     },
+    "_hi": {
+      "iconPath": "./hi.svg"
+    },
     "_hlp": {
       "iconPath": "./hlp.svg"
+    },
+    "_hpgl": {
+      "iconPath": "./hpgl.svg"
+    },
+    "_hsc": {
+      "iconPath": "./hsc.svg"
+    },
+    "_icmt": {
+      "iconPath": "./icmt.svg"
     },
     "_ics": {
       "iconPath": "./ics.svg"
@@ -1670,8 +1738,14 @@
     "_klc": {
       "iconPath": "./klc.svg"
     },
+    "_las": {
+      "iconPath": "./las.svg"
+    },
     "_lib": {
       "iconPath": "./lib.svg"
+    },
+    "_lng": {
+      "iconPath": "./lng.svg"
     },
     "_lnk": {
       "iconPath": "./lnk.svg"
@@ -1681,6 +1755,9 @@
     },
     "_lrcat": {
       "iconPath": "./lrcat.svg"
+    },
+    "_mcmeta": {
+      "iconPath": "./mcmeta.svg"
     },
     "_mobi": {
       "iconPath": "./mobi.svg"
@@ -1695,11 +1772,38 @@
       "fontCharacter": "\\E00C",
       "fontColor": "#f49600"
     },
+    "_odg": {
+      "iconPath": "./odg.svg"
+    },
+    "_odp": {
+      "iconPath": "./odp.svg"
+    },
+    "_ods": {
+      "iconPath": "./ods.svg"
+    },
+    "_odt": {
+      "iconPath": "./odt.svg"
+    },
+    "_pak": {
+      "iconPath": "./pak.svg"
+    },
     "_par": {
       "iconPath": "./par.svg"
     },
+    "_pb": {
+      "iconPath": "./pb.svg"
+    },
+    "_pc": {
+      "iconPath": "./pc.svg"
+    },
+    "_pcb": {
+      "iconPath": "./pcb.svg"
+    },
     "_pek": {
       "iconPath": "./pek.svg"
+    },
+    "_pif": {
+      "iconPath": "./pif.svg"
     },
     "_pkl": {
       "fontCharacter": "\\E07B",
@@ -1720,8 +1824,14 @@
     "_ps": {
       "iconPath": "./ps.svg"
     },
+    "_pst": {
+      "iconPath": "./pst.svg"
+    },
     "_pub": {
       "iconPath": "./pub.svg"
+    },
+    "_rdp": {
+      "iconPath": "./rdp.svg"
     },
     "_reg": {
       "iconPath": "./reg.svg"
@@ -1735,11 +1845,29 @@
     "_rtf": {
       "iconPath": "./rtf.svg"
     },
+    "_safari": {
+      "iconPath": "./safari.svg"
+    },
+    "_sbsar": {
+      "iconPath": "./sbsar.svg"
+    },
+    "_ses": {
+      "iconPath": "./ses.svg"
+    },
     "_sfd": {
       "iconPath": "./sfd.svg"
     },
+    "_skin": {
+      "iconPath": "./skin.svg"
+    },
+    "_skp": {
+      "iconPath": "./skp.svg"
+    },
     "_sldasm": {
       "iconPath": "./sldasm.svg"
+    },
+    "_sqlite": {
+      "iconPath": "./sqlite.svg"
     },
     "_src": {
       "iconPath": "./src.svg"
@@ -1762,6 +1890,9 @@
     "_tsp": {
       "iconPath": "./tsp.svg"
     },
+    "_usd": {
+      "iconPath": "./usd.svg"
+    },
     "_vb": {
       "iconPath": "./vb.svg"
     },
@@ -1774,11 +1905,20 @@
     "_vcf": {
       "iconPath": "./vcf.svg"
     },
+    "_vim": {
+      "iconPath": "./vim.svg"
+    },
     "_vsix": {
       "iconPath": "./vsix.svg"
     },
+    "_vsk": {
+      "iconPath": "./vsk.svg"
+    },
     "_wcbf": {
       "iconPath": "./wcbf.svg"
+    },
+    "_wcbk": {
+      "iconPath": "./wcbk.svg"
     },
     "_wcgr": {
       "iconPath": "./wcgr.svg"
@@ -1786,8 +1926,14 @@
     "_wctp": {
       "iconPath": "./wctp.svg"
     },
+    "_xd": {
+      "iconPath": "./xd.svg"
+    },
     "_xmp": {
       "iconPath": "./xmp.svg"
+    },
+    "_zdt": {
+      "iconPath": "./zdt.svg"
     }
   },
   "file": "_default",
@@ -2048,24 +2194,43 @@
     "accdb": "_accdb",
     "ada": "_ada",
     "aep": "_aep",
+    "aepx": "_aep",
     "af": "_af",
     "afdesign": "_af",
     "af~lock~": "_af",
     "afphoto": "_af",
     "afpub": "_af",
+    "aif": "_audio",
+    "ait": "_illustrator",
+    "applescript": "_apple",
+    "arsc": "_arsc",
+    "art": "_art",
     "aseprite": "_aseprite",
+    "aseprite-extension": "_aseprite",
     "ase": "_aseprite",
+    "asx": "_audio",
+    "atn": "_photoshop",
     "atsp": "_tsp",
+    "aup": "_aup",
+    "aup3": "_aup",
+    "aup3-shm": "_aup",
+    "aup3-wal": "_aup",
+    "aup4": "_aup",
+    "av$": "_clock_1",
     "bak": "_bak",
     "bcard": "_bcard",
     "bin": "_bin",
     "blend": "_blend",
     "blend1": "_blend",
+    "blend2": "_blend",
     "blob": "_blob",
     "bmp": "_image",
+    "boot": "_boot",
     "btw": "_btw",
     "cab": "_cab",
     "card": "_card",
+    "cdc": "_auto",
+    "cdm": "_cdm",
     "chm": "_html_2",
     "chproj": "_chproj",
     "cnt": "_cnt",
@@ -2073,47 +2238,98 @@
     "cr3": "_imageraw",
     "crcard": "_crcard",
     "crdownload": "_crdownload",
+    "crl": "_lock",
     "dat": "_dat",
     "db": "_config",
+    "dbproj": "_database",
+    "dbq": "_auto",
+    "dic": "_word",
+    "diz": "_zip",
     "dll": "_config",
     "dn": "_dn",
     "dng": "_imageraw",
     "dol": "_elf",
+    "dotm": "_word",
+    "dotx": "_word",
     "drawio": "_drawio",
-    "dwt": "_dwt",
+    "dwf": "_dwf",
     "dwg": "_dwg",
+    "dwt": "_dwt",
+    "dxf": "_dxf",
+    "dxx": "_auto",
     "elf": "_elf",
     "emf": "_svg",
     "eml": "_eml",
     "enb": "_enb",
     "enw": "_ris",
+    "epr": "_photoshop",
     "eps": "_svg",
     "epub": "_epub",
+    "err": "_err",
+    "error": "_err",
+    "exc": "_windows",
     "exe": "_exe",
+    "exr": "_blend",
+    "ex_": "_exe",
+    "f": "_f",
+    "f3d": "_fus",
+    "fds": "_fds",
+    "fnt": "_font",
+    "fxg": "_xml",
     "gcode": "_gcode",
     "gct": "_elf",
     "ggr": "_ggr",
+    "gid": "_gid",
     "glb": "_svg_1",
+    "glsl": "_glsl",
+    "gs": "_gs",
     "gvdesign": "_gvdesign",
     "gz": "_tgz",
+    "hdr": "_image",
     "heic": "_image",
     "heif": "_image",
+    "hi": "_hi",
     "hlp": "_hlp",
+    "hpgl": "_hpgl",
+    "hsc": "_hsc",
+    "icmt": "_icmt",
     "ics": "_ics",
     "idlk": "_indd",
     "idml": "_indd",
+    "idpk": "_indd",
+    "ind": "_indd",
     "indb": "_indd",
+    "inca": "_icmt",
+    "incd": "_icmt",
+    "incp": "_icmt",
+    "inct": "_icmt",
+    "incx": "_icmt",
+    "indesignplugin": "_indd",
+    "indl": "_indd",
+    "indk": "_indd",
+    "indp": "_indd",
+    "inds": "_indd",
+    "indt": "_indd",
     "inf": "_config",
     "ini": "_ini",
+    "inx": "_indd",
     "iso": "_iso",
     "jfif": "_image",
     "jpf": "_image",
     "jsxbin": "_bin",
+    "jxl": "_image",
     "klc": "_klc",
+    "las": "_las",
+    "ldf": "_database",
+    "lex": "_windows",
     "lib": "_lib",
+    "library-ms": "_windows",
+    "lin": "_auto",
+    "lng": "_lng",
     "lnk": "_lnk",
     "loc": "_lock",
     "lock": "_lock",
+    "lok": "_lock",
     "log": "_log",
     "lrcat": "_lrcat",
     "lrcat-data": "_lrcat",
@@ -2121,10 +2337,16 @@
     "lst": "_db_1_light",
     "m4v": "_video",
     "makefile": "_makefile",
+    "maker": "_chproj",
+    "mcmeta": "_mcmeta",
+    "mdb": "_accdb",
+    "mdf": "_database",
+    "mdl": "_blend",
     "mdw": "_accdb",
     "mhtml": "_html",
     "mkv": "_video",
     "mobi": "_mobi",
+    "mogrt": "_prproj",
     "mp2": "_video",
     "mpa": "_video",
     "mpc": "_video",
@@ -2134,45 +2356,105 @@
     "msg": "_eml",
     "mtl": "_svg_1",
     "mts": "_video",
+    "mydocs": "_windows",
     "nef": "_imageraw",
     "o": "_o",
+    "odg": "_odg",
+    "odp": "_odp",
+    "ods": "_ods",
+    "odt": "_odt",
+    "omf": "_audio",
+    "p3l": "_photoshop",
+    "p3m": "_photoshop",
+    "p7c": "_lock",
+    "pak": "_pak",
     "par": "_par",
+    "param": "_par",
+    "pat": "_auto",
+    "pb": "_pb",
+    "pc": "_pc",
+    "pcb": "_pcb",
+    "pdb": "_database",
+    "pdd": "_photoshop",
     "pek": "_pek",
+    "pif": "_pif",
     "pkf": "_pek",
     "pgn": "_pgn",
     "pkl": "_pkl",
     "pixil": "_pixil",
+    "plt": "_auto",
+    "pmg": "_indd",
     "ppt": "_ppt",
     "pptx": "_ppt",
+    "pr": "_config",
+    "prfpset": "_prproj",
+    "prm": "_par",
     "prproj": "_prproj",
+    "prsl": "_prproj",
+    "prst": "_indd",
+    "prsx": "_ppt",
+    "ps": "_config",
     "psb": "_photoshop",
+    "psf": "_photoshop",
+    "pst": "_pst",
+    "ptw": "_auto",
     "pub": "_pub",
     "puppet": "_chproj",
+    "pwt": "_auto",
     "pyc": "_python_cache",
     "rar": "_tgz",
     "raw": "_imageraw",
+    "rdp": "_rdp",
     "reg": "_reg",
     "rel": "_config",
+    "resource": "_config",
     "ret": "_ret",
     "ris": "_ris",
     "rtf": "_rtf",
     "rw2": "_imageraw",
+    "sbsar": "_sbsar",
+    "sequ": "_pdf",
+    "ses": "_ses",
+    "sesx": "_ses",
+    "setting": "_config",
+    "settings": "_config",
     "sfd": "_sfd",
+    "skin": "_skin",
+    "skp": "_skp",
+    "sld": "_sldasm",
     "sldasm": "_sldasm",
     "slddrw": "_sldasm",
     "sldprt": "_sldasm",
+    "snd": "_audio",
+    "snp": "_accdb",
+    "so": "_config",
+    "sqlite": "_sqlite",
+    "sqlite3": "_sqlite",
+    "sqlitedb": "_sqlite",
+    "sqlproj": "_db",
     "src": "_src",
     "srt": "_srt",
     "sst": "_sst",
+    "svgz": "_svg",
+    "swn": "_vim",
+    "swo": "_vim",
+    "swp": "_vim",
     "szs": "_elf",
     "tar": "_tgz",
+    "temp": "_clock_1",
     "tif": "_image",
     "til": "_til",
     "tgz": "_tgz",
+    "thmx": "_word",
     "thp": "_video",
     "tour": "_tour",
     "tsp": "_tsp",
+    "ttc": "_font",
     "tz": "_tgz",
+    "unt": "_auto",
+    "usd": "_usd",
+    "usda": "_usd",
+    "usdc": "_usd",
     "vb": "_vb",
     "vbp": "_vbp",
     "vbproj": "_vbp",
@@ -2180,14 +2462,28 @@
     "vcf": "_vcf",
     "vff": "_elf",
     "vsix": "_vsix",
+    "vsk": "_vsk",
     "wcbf": "_wcbf",
     "wcgr": "_wcgr",
+    "wcbk": "_wcbk",
     "wctp": "_wctp",
+    "webhistory": "_safari",
     "wmv": "_video",
+    "wpd": "_word",
+    "wri": "_word",
+    "xd": "_xd",
+    "xlsb": "_xls",
     "xlsm": "_xls",
+    "xlsmhtml": "_xls",
     "xlt": "_xls",
+    "xlthtml": "_xls",
+    "xltm": "_xls",
+    "xltx": "_xls",
     "xmp": "_xmp",
-    "xps": "_ps"
+    "xps": "_ps",
+    "xslt": "_xls",
+    "xspf": "_audio",
+    "zdt": "_zdt"
   },
   "fileNames": {
     "mix": "_hex",
